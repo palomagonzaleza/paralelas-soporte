@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soporte · Paralelas</title>
+<style>
+  :root { --canvas: #F2EEE3; --surface: #FBF9F4; --ink: #161B45; --soft: #565B7E; --line: #DAD3C1; --link: #293379; --gold: #E5A300; --on-gold: #161B45; }
+  @media (prefers-color-scheme: dark) {
+    :root { --canvas: #0B0E26; --surface: #181D48; --ink: #F2EEE3; --soft: #A9AED0; --line: #2C3266; --link: #E5A300; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--canvas); color: var(--ink); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px; }
+  nav a { padding: 6px 14px; border-radius: 999px; border: 2px solid var(--ink); color: var(--ink); text-decoration: none; font-weight: 700; font-size: 15px; }
+  h1 { font-size: 34px; line-height: 1.1; margin: 0 0 8px; font-weight: 900; letter-spacing: -.01em; }
+  .sub { color: var(--soft); margin: 0 0 28px; }
+  h2 { font-size: 21px; margin: 36px 0 12px; }
+  p, li { margin: 0 0 12px; }
+  ol, ul { padding-left: 22px; margin: 0 0 12px; }
+  a { color: var(--link); }
+  details { background: var(--surface); border: 2px solid var(--line); border-radius: 18px; padding: 14px 18px; margin-bottom: 10px; }
+  details[open] { border-color: var(--ink); }
+  summary { font-weight: 700; cursor: pointer; }
+  details > *:not(summary):first-of-type { margin-top: 10px; }
+  details p:last-child, details ol:last-child, details ul:last-child { margin-bottom: 0; }
+  .contact { background: var(--surface); border: 2px solid var(--line); border-radius: 18px; padding: 18px; }
+  .btn { display: inline-block; background: var(--gold); color: var(--on-gold); font-weight: 700; text-decoration: none; border-radius: 999px; padding: 12px 22px; margin-top: 4px; }
+  .note { color: var(--soft); font-size: 15px; }
+  hr { border: 0; border-top: 6px solid var(--ink); margin: 64px 0 32px; }
+  .lang { font-weight: 700; color: var(--soft); font-size: 14px; letter-spacing: .02em; margin: 0 0 8px; }
+</style>
+</head>
+<body>
+<main>
+  <nav>
+    <a href="index.html">Paralelas</a>
+    <a href="privacidad.html">Privacidad</a>
+    <a href="#en" lang="en">English</a>
+  </nav>
+
+  <article lang="es">
+    <h1>Soporte</h1>
+    <p class="sub">Respuestas rápidas sobre Paralelas, y cómo pedir ayuda si algo no anda.</p>
+
+    <h2>Preguntas frecuentes</h2>
+
+    <details>
+      <summary>¿Cómo invito a mi pareja?</summary>
+      <ol>
+        <li>Tocá tu foto (arriba) para abrir Configuración y elegí «Sumar a tu pareja». Si recién creaste el hogar, el código aparece en el paso siguiente.</li>
+        <li>Mandale el código de 6 caracteres con «Compartir código», o copialo con «Copiar código».</li>
+        <li>Tu pareja instala Paralelas, toca «Tengo un código», lo escribe y crea su cuenta. Listo: ya están en el mismo hogar.</li>
+      </ol>
+      <p>El código vence a los 7 días. Si venció, generá uno nuevo con «Código nuevo». Un hogar es de dos personas.</p>
+    </details>
+
+    <details>
+      <summary>¿Qué diferencia hay entre compartido y personal?</summary>
+      <p>Cada vez que cargás algo elegís si es compartido o personal.</p>
+      <ul>
+        <li><strong>Compartido</strong>: lo ven los dos, con todos sus detalles. Aparece en «Nuestro».</li>
+        <li><strong>Personal</strong>: el detalle es solo tuyo. Aparece en «Mío». Tu pareja ve tu total del mes, pero nunca cada movimiento, ni su categoría ni su nota.</li>
+      </ul>
+      <p>Tu pareja también ve cómo va tu mes de ahorro, como porcentaje. Si preferís que no, apagá «Mostrar cómo va mi mes» en Configuración → Privacidad.</p>
+    </details>
+
+    <details>
+      <summary>¿Cómo borro mi cuenta?</summary>
+      <ol>
+        <li>Tocá tu foto para abrir Configuración.</li>
+        <li>En Cuenta, tocá «Borrar mi cuenta» y confirmá.</li>
+      </ol>
+      <p>Se borran tu cuenta, tu foto y tus movimientos y metas personales, y no se puede deshacer. Lo compartido (movimientos y metas compartidas, la casa y sus monedas) queda con tu pareja. Si estás sola o solo en el hogar, se borra todo. El detalle está en la <a href="privacidad.html">política de privacidad</a>.</p>
+    </details>
+
+    <details>
+      <summary>¿Cómo salgo del hogar?</summary>
+      <p>En Configuración → Cuenta, tocá «Salir del hogar». Tu cuenta sigue, y después podés crear un hogar nuevo o unirte a otro con un código.</p>
+      <p>Lo compartido queda con tu pareja y tus cosas personales de ese hogar se borran. El hogar recibe un código nuevo, así que el anterior deja de servir. Si estás sola o solo, la opción se llama «Empezar de cero» y borra el hogar.</p>
+    </details>
+
+    <details>
+      <summary>¿Cómo funcionan los recordatorios?</summary>
+      <p>En Configuración → Plata → «Avisame si no cargué nada» elegí 9:00, 13:00 o 21:00, o «Nunca». Si ese día ya cargaste algo, no te avisa.</p>
+      <p>Es una notificación de tu propio iPhone. Si no te llega, fijate que las notificaciones de Paralelas estén permitidas en Ajustes del iPhone → Notificaciones.</p>
+    </details>
+
+    <details>
+      <summary>Me olvidé la contraseña</summary>
+      <p>Por ahora la app no tiene forma de recuperarla. Abrí un issue (abajo) contando qué email usás, sin poner nunca tu contraseña, y se te ayuda a recuperar el acceso.</p>
+    </details>
+
+    <h2>Contacto</h2>
+    <div class="contact">
+      <p>Abrí un issue en <a href="https://github.com/palomagonzaleza/paralelas-soporte/issues">https://github.com/palomagonzaleza/paralelas-soporte/issues</a></p>
+      <a class="btn" href="https://github.com/palomagonzaleza/paralelas-soporte/issues">Abrir un issue</a>
+      <p class="note" style="margin-top:14px">Los issues son públicos: no pongas tu contraseña, montos ni datos personales. Contá qué pasó, qué esperabas y qué modelo de iPhone y versión de iOS tenés. Necesitás una cuenta gratuita de GitHub.</p>
+    </div>
+  </article>
+
+  <hr>
+
+  <article id="en" lang="en">
+    <p class="lang">ENGLISH</p>
+    <h1>Support</h1>
+
+    <details>
+      <summary>How do I invite my partner?</summary>
+      <p>Tap your picture to open Settings and choose "Add a partner". Send the 6-character code with "Share code". Your partner installs Paralelas, taps "I have a code", types it and creates their account. Codes expire after 7 days; get a fresh one with "New code".</p>
+    </details>
+
+    <details>
+      <summary>Shared vs personal</summary>
+      <p>Each entry is shared or personal. Shared entries are fully visible to both of you ("Ours"). Personal entries are yours ("Mine"); your partner sees your monthly total, never the individual entries. You can hide your month's progress in Settings → Privacy.</p>
+    </details>
+
+    <details>
+      <summary>How do I delete my account?</summary>
+      <p>Settings → Account → "Delete my account". Your account, photo and personal entries and goals are deleted for good. Shared entries, shared goals, the home and its coins stay with your partner. See the <a href="privacidad.html#en">privacy policy</a>.</p>
+    </details>
+
+    <details>
+      <summary>How do I leave the household?</summary>
+      <p>Settings → Account → "Leave the household". Your account stays. Shared things stay with your partner, your personal ones from that household are deleted. When you're alone it's called "Start over" and deletes the household.</p>
+    </details>
+
+    <details>
+      <summary>Reminders</summary>
+      <p>Settings → Money → "Remind me if I haven't logged": 9:00, 13:00, 21:00 or Never. It stays quiet on days you've already logged. If nothing arrives, allow notifications for Paralelas in the iPhone's Settings.</p>
+    </details>
+
+    <details>
+      <summary>I forgot my password</summary>
+      <p>The app can't reset passwords yet. Open an issue with the email you use (never your password) and you'll get help.</p>
+    </details>
+
+    <h2>Contact</h2>
+    <div class="contact">
+      <p>Open an issue at <a href="https://github.com/palomagonzaleza/paralelas-soporte/issues">https://github.com/palomagonzaleza/paralelas-soporte/issues</a>. Issues are public: don't include passwords, amounts or personal details.</p>
+    </div>
+  </article>
+</main>
+</body>
+</html>
